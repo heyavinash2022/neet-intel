@@ -1,32 +1,32 @@
 # NEET Niche Brief — 2026-11-28
 
-**Verdict:** The niche is riding "Neet2026" — strongest post is "Part 1 - NEET 2027 - Black Book Question🔥 #blackbook #neet2026 #samap" (1.3L new views).
-- **Topic:** Neet2026 / book / physicswallah
-- **Title formula:** ~62 chars, usually with emoji (‼️❓📉), an ALL-CAPS word.
-- **Student emotion:** focused on miss, drop, dropper
+**Verdict:** The niche is riding "Dream" — strongest post is "LIVE Orientation Session | Yakeen NEET Endgame 2027 for NEET Droppers�" (36.9K new views).
+- **Topic:** Dream / neet2027 / mbbs
+- **Title formula:** ~60 chars, usually with emoji (‼️❓📉), an ALL-CAPS word.
+- **Student emotion:** focused on miss, only, backlog
 
 ## Biggest movers
-1. **Part 1 - NEET 2027 - Black Book Question🔥 #blackbook #neet2026 #samaptimam** — Competition Wallah — 2.7L views (+1.3L)
-2. **Show this to your Parents if they refuse PROTEIN #shorts #viral #protein #gym** — Pratyaksh Agarwal — 44.3K views (+44.3K)
-3. **MR Sir ne Roast Kar Diya Ritik Sir Ko 😂 - Diwali Mela Short** — Physics Wallah - Alakh Pandey — 22.7L views (+41.5K)
-4. **Vipin Sir on Call with his Mother❤️ #pw #neet #physicswallah** — Competition Wallah — 64.2K views (+33.3K)
-5. **Puri Jaan Laga Do!!🔥 #pw #neet #physicswallah** — Competition Wallah — 32.9K views (+32.9K)
-6. **CBT or offline ✅ NEET 2027 #neet #neet2027** — Sankalp NEET Vedantu — 31.9K views (+31.9K)
-7. **Aapka Selection aur Accha College!!💯🔥 #pw #neet #physicswallah** — Competition Wallah — 25.3K views (+25.3K)
-8. **CHEMICAL CONTROL & INTEGRATION Complete Chapter in 1 Video | Class 11th NEET | Hyperbiologist** — Competition Wallah — 59.3K views (+23.0K)
+1. **LIVE Orientation Session | Yakeen NEET Endgame 2027 for NEET Droppers🔥 | NEET 2027** — Yakeen — 36.9K views (+36.9K)
+2. **Life after cracking NEET (mbbs | dream bike|dream physique) #shorts #routine #mbbs #asmr** — Pratyaksh Agarwal — 36.6K views (+36.6K)
+3. **Savage Roasting by Pankaj Sir & MR Sir 😂 #pw #physicswallah #neet2027** — Yakeen — 34.9K views (+34.9K)
+4. **Part 1 - NEET 2027 - Black Book Question🔥 #blackbook #neet2026 #samaptimam** — Competition Wallah — 2.9L views (+24.0K)
+5. **Show this to your Parents if they refuse PROTEIN #shorts #viral #protein #gym** — Pratyaksh Agarwal — 67.4K views (+23.1K)
+6. **Emotional Story of a Middle Class Parent to make their kid a Doctor #neetpreparation #neet2027** — Dr. Rakshita Singh — 87.8L views (+21.4K)
+7. **MR Sir ne Roast Kar Diya Ritik Sir Ko 😂 - Diwali Mela Short** — Physics Wallah - Alakh Pandey — 22.9L views (+18.7K)
+8. **Dream of every NEET Aspirant** — Dr. Parth Goyal — 16.5K views (+16.5K)
 
-## New uploads (17)
-- Aapka Selection aur Accha College!!💯🔥 #pw #neet #physicswallah — Competition Wallah (25.3K views)
-- Puri Jaan Laga Do!!🔥 #pw #neet #physicswallah — Competition Wallah (32.9K views)
-- LAST 150 DAYS Left for NEET 2027 ! Is it still Possible to crack GMC? #neet2027 — Sankalp NEET Vedantu (7.1K views)
-- CBT or offline ✅ NEET 2027 #neet #neet2027 — Sankalp NEET Vedantu (31.9K views)
-- HItesh Sir Birthday LIVE Class🥳🔥 #pw #neet #physicswallah — Yakeen (13.6K views)
-- LIVE Orientation Session | Yakeen NEET Endgame 2027 for NEET Droppers🔥 | NEET 2027 — Yakeen (0 views)
-- Coordination Compound | NCERT Line by Line Questions | NEET 2027 — Dr. Anand Mani (984 views)
-- MR Sir vs Popu Mama 😂 Roast Ka Maha Yudh! | All Married Teachers EXPOSED! 💀 — PW COMBATANT  (6.9K views)
-- Sirf Class Content Se Selection? 😱 MR Sir Reveals the Roadmap to AIR Under 100 | NEET 2027 — PW COMBATANT  (21.0K views)
-- Bhiaya neet me OMR kese bharni hai ? — Dr. Parth Goyal (8.6K views)
+## New uploads (12)
+- How to SPEAK ENGLISH ?? by Alakh Sir — Physics Wallah - Alakh Pandey (0 views)
+- CHEMICAL CONTROL & COORDINATION in 1 Shot | NCERT Line by Line 🔥 | NEET 2027 — Yakeen (5.4K views)
+- Savage Roasting by Pankaj Sir & MR Sir 😂 #pw #physicswallah #neet2027 — Yakeen (34.9K views)
+- 90% Students Don't Know How to Analyse Tests! 🚨 7 Deadly Mistakes | SKC Sir | NEET 2027 Strategy — PW COMBATANT  (3.6K views)
+- Fear of NEET Physics? Stop Doing This Right Now! — Dr. Parth Goyal (5.8K views)
+- Dream of every NEET Aspirant — Dr. Parth Goyal (16.5K views)
+- Grout bhar denge 🤡🤡 — Dr. Parth Goyal (9.1K views)
+- Ego So High, Failure Isn’t an Option! 🔥 — Dr. Parth Goyal (2.8K views)
+- Hardwork to crack NEET 2027 🎯💯 — SUDHANSHU [MBBS]- Mentexx (4.4K views)
+- Crack NEET 2027 guaranteed 💯 — SUDHANSHU [MBBS]- Mentexx (11.2K views)
 
 ## Audience demand
-129 comments · 7 questions · 1 panic signals.
-Themes: miss, drop, dropper, please, backlog, only, kaise, confused, marks, help
+146 comments · 8 questions · 4 panic signals.
+Themes: miss, only, backlog, please, left, kaise, mbbs, increase, confused, marks, help
