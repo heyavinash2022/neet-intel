@@ -1,32 +1,32 @@
-# NEET Niche Brief — 2026-12-02
+# NEET Niche Brief — 2026-12-03
 
-**Verdict:** The niche is riding "Physicswallah" — strongest post is "NEET 2027 - Blackbook Questions🔥 #pw #neet #physicswallah" (1.0L new views).
-- **Topic:** Physicswallah / blackbook / questions
-- **Title formula:** ~63 chars, usually with a year (NEET 2027), emoji (‼️❓📉), an ALL-CAPS word.
-- **Student emotion:** focused on please, must, only
+**Verdict:** The niche is riding "Physicswallah" — strongest post is "Give up Karne ka Man😕💯 #pw #neet #physicswallah" (50.2K new views).
+- **Topic:** Physicswallah / class / 11th
+- **Title formula:** ~66 chars, usually with emoji (‼️❓📉), an ALL-CAPS word.
+- **Student emotion:** focused on drop, please, dropper
 
 ## Biggest movers
-1. **NEET 2027 - Blackbook Questions🔥 #pw #neet #physicswallah** — Competition Wallah — 1.0L views (+1.0L)
-2. **NCERT was a kavi 😌** — Dr. Parth Goyal — 62.7K views (+62.7K)
-3. **Yeh Habit Develop Karlo😳💯 #pw #neet #physicswallah** — Competition Wallah — 57.1K views (+55.5K)
-4. **NEET 2027 - Attempt Paper Like Topper🔥 | A-B-C Strategy📚** — Yakeen — 42.3K views (+42.3K)
-5. **MR Sir ne Roast Kar Diya Ritik Sir Ko 😂 - Diwali Mela Short** — Physics Wallah - Alakh Pandey — 23.7L views (+36.8K)
-6. **Part 2 - NEET 2027 - BlackBook Question #blackbook #neet2027 #sudhansusir** — Competition Wallah — 2.3L views (+26.9K)
-7. **Buy Best Sunscreen- Doctor Explains #skincare  #sunscreen** — Dr. Rakshita Singh — 37.9L views (+24.8K)
-8. **Even AIR 3 Did this Mistake ☠️😱 #neet2027 #pw #physicswallah** — Competition Wallah — 90.3K views (+23.8K)
+1. **Give up Karne ka Man😕💯 #pw #neet #physicswallah** — Competition Wallah — 50.2K views (+50.2K)
+2. **BIOMOLECULES Complete Chapter in 1 Video | Class 11th NEET | Hyperbiologist** — Competition Wallah — 34.6K views (+34.6K)
+3. **MR Sir ne Roast Kar Diya Ritik Sir Ko 😂 - Diwali Mela Short** — Physics Wallah - Alakh Pandey — 24.0L views (+29.1K)
+4. **Agar NEET Exam Jeetna Hai!!🔥💯 #pw #neet #physicswallah** — Yakeen — 28.8K views (+28.8K)
+5. **15 Din Ka Kaam Sirf 3 Din Mein Kaise Karein? 😳 | Elon Musk Rule for NEET Aspirants | MR Sir ** — PW COMBATANT  — 37.3K views (+24.9K)
+6. **Charcha With MR Sir🔥 ft. NEET Toppers💪🏻 #pw #neet #mrsir** — Competition Wallah — 24.6K views (+24.6K)
+7. **NCERT was a kavi 😌** — Dr. Parth Goyal — 83.9K views (+21.2K)
+8. **NEET 2027 - Attempt Paper Like Topper🔥 | A-B-C Strategy📚** — Yakeen — 63.2K views (+20.9K)
 
-## New uploads (35)
-- Comfort Zone Chhod De😡💯 #pw #neet #physicswallah — Competition Wallah (19.4K views)
-- NEET 2027 - Blackbook Questions🔥 #pw #neet #physicswallah — Competition Wallah (1.0L views)
-- Morphology of Flowering Plants in 1 Shot | NCERT Line by Line 🔥 | NEET 2027 — Yakeen (950 views)
-- 5 Month Enough for NEET 2027💯 #pw #neet #physicswallah — Yakeen (7.7K views)
-- NEET 2027 - Attempt Paper Like Topper🔥 | A-B-C Strategy📚 — Yakeen (42.3K views)
-- Human Reproduction : 66 Most Important Questions For NEET 2027 Biology | Dr. Anand Mani — Dr. Anand Mani (427 views)
-- Aldehyde Ketone and Carboxylic Acid One Shot | Class 12 NCERT Chemistry | NEET 2027 — Dr. Anand Mani (2 views)
-- Reproductive Health One Shot | Class 12 NCERT Biology | NEET 2027 — Dr. Anand Mani (0 views)
-- Human Reproduction One Shot | Class 12 NCERT Biology | NEET 2027 — Dr. Anand Mani (2.5K views)
-- Classification of elements and Periodicity in Properties One Shot | Class 11 NCERT Chemistry — Dr. Anand Mani (0 views)
+## New uploads (17)
+- Charcha With MR Sir🔥 ft. NEET Toppers💪🏻 #pw #neet #mrsir — Competition Wallah (24.6K views)
+- BIOMOLECULES Complete Chapter in 1 Video | Class 11th NEET | Hyperbiologist — Competition Wallah (34.6K views)
+- Give up Karne ka Man😕💯 #pw #neet #physicswallah — Competition Wallah (50.2K views)
+- Listen 😭10:30 PM thought…if you agree, maybe it’s worth it. 🥹|11th biology | #neetpreparation — Sankalp NEET Vedantu (9.6K views)
+- Agar SELECTION Lena Hai!!😳💯 #pw #neet #physicswallah — Yakeen (5.7K views)
+- Agar NEET Exam Jeetna Hai!!🔥💯 #pw #neet #physicswallah — Yakeen (28.8K views)
+- Some Basic Concepts of Chemistry One Shot | Mole Concept | Class 11 NCERT | NEET 2027 — Dr. Anand Mani (285 views)
+- Fill These Forms Before NEET 2027 | Career Option Other Than MBBS for NEET 2027 PCB Students — Dr. Anand Mani (3.8K views)
+- NEET 2027 Exam: CBT Or Pen-Paper Test Series? 🤔 Best Test Series for NEET 2027 | Dr. Anand Mani — Dr. Anand Mani (5.6K views)
+- Only 5 Months Left & NTA Is Unpredictable 💀 NEET 2027 Reality Check by Pankaj Sir — PW COMBATANT  (6.2K views)
 
 ## Audience demand
-137 comments · 3 questions · 1 panic signals.
-Themes: please, must, only, help, miss, drop, dropper, rank, marks, fear
+97 comments · 1 questions · 6 panic signals.
+Themes: drop, please, dropper, rank, fear, only, kaise
