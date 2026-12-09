@@ -1,32 +1,32 @@
-# NEET Niche Brief — 2026-12-08
+# NEET Niche Brief — 2026-12-09
 
-**Verdict:** The niche is riding "Class" — strongest post is "Saleem Sir Interview in PW 😱" (7.3L new views).
-- **Topic:** Class / neet2027 / complete
-- **Title formula:** ~66 chars, usually with a year (NEET 2027), emoji (‼️❓📉), an ALL-CAPS word.
-- **Student emotion:** focused on miss, backlog, please
+**Verdict:** The niche is riding "Class" — strongest post is "Saleem Sir Interview in PW 😱" (9.3L new views).
+- **Topic:** Class / vipinsir / physicswallah
+- **Title formula:** ~58 chars, usually with emoji (‼️❓📉), an ALL-CAPS word.
+- **Student emotion:** focused on miss, please, help
 
 ## Biggest movers
-1. **Saleem Sir Interview in PW 😱** — Physics Wallah - Alakh Pandey — 7.3L views (+7.3L)
-2. **Guess karo Kya Aane Wala Hai? - #neet2027 #vipinsir #samaptimam** — Competition Wallah — 3.2L views (+3.2L)
-3. **Complete OPTICS in One Video || Class 12th NEET || MR Sir** — Yakeen — 3.2L views (+1.8L)
-4. **PW NEET Faculties X Marvel Character🔥 #pw #neet #physicswallah** — Competition Wallah — 4.0L views (+1.0L)
-5. **NEET 2027: First Attempt में Selection कैसे लें? 🔥 | Class 12 Boards + NEET Strategy** — Competition Wallah — 91.4K views (+91.4K)
-6. **Backlogs in December? Only 3 Months to Complete Your Syllabus! MR Sir’s Master Plan | NEET 2027 ** — PW COMBATANT  — 84.8K views (+84.8K)
-7. **IUPAC in ONE SHOT || All Concepts, Tricks & PYQ || NEET 2027** — Competition Wallah — 3.3L views (+68.4K)
-8. **NEET 2027 Preparation Strategy 🔥 | Backlog कैसे Cover करें? Mock Test & Analysis** — Yakeen — 2.0L views (+45.6K)
+1. **Saleem Sir Interview in PW 😱** — Physics Wallah - Alakh Pandey — 16.6L views (+9.3L)
+2. **Something Crazy is Coming Soon...🔥🤝 - #vipinsir #trending** — Competition Wallah — 1.6L views (+1.6L)
+3. **PW NEET Faculties X Marvel Character🔥 #pw #neet #physicswallah** — Competition Wallah — 5.5L views (+1.5L)
+4. **The Power of Your Own Money #independent #women #motivation #financialfreedom** — Dr. Rakshita Singh — 95.2K views (+95.2K)
+5. **Cricket LIVE Commentary 🔥** — Physics Wallah - Alakh Pandey — 85.7K views (+85.7K)
+6. **Yakeen 3.0 2027 - 1st Free Class of Organic Chemistry by Amit Sir🔥 || NEET 2027** — Yakeen — 84.9K views (+84.9K)
+7. **Yakeen 3.0 2027 - 1st Free Class of Organic Chemistry by Yogesh Sir🔥 || NEET 2027** — Yakeen — 64.4K views (+64.4K)
+8. **Backlogs in December? Only 3 Months to Complete Your Syllabus! MR Sir’s Master Plan | NEET 2027 ** — PW COMBATANT  — 1.4L views (+56.1K)
 
-## New uploads (18)
-- NEET 2027: First Attempt में Selection कैसे लें? 🔥 | Class 12 Boards + NEET Strategy — Competition Wallah (91.4K views)
-- Guess karo Kya Aane Wala Hai? - #neet2027 #vipinsir #samaptimam — Competition Wallah (3.2L views)
-- Saleem Sir Interview in PW 😱 — Physics Wallah - Alakh Pandey (7.3L views)
-- Important update  | genetics — Sankalp NEET Vedantu (7.6K views)
-- Yakeen 3.0 2027 - 1st Free Class of Organic Chemistry by Amit Sir🔥 || NEET 2027 — Yakeen (0 views)
-- Yakeen 3.0 2027 - 1st Free Class of Organic Chemistry by Yogesh Sir🔥 || NEET 2027 — Yakeen (0 views)
-- BIOMOLECULES in 1 Shot | NCERT Line by Line 🔥 | NEET 2027 — Yakeen (10.7K views)
-- Effort Lagana Padega!!🔥💪 #pw #neet #physicswallah — Yakeen (16.8K views)
-- Human Health & Disease 🔥 |  60 Most Expected Questions for NEET 2027 | NEET Biology — Dr. Anand Mani (1.9K views)
-- Human Health and Disease One Shot | Class 12 NCERT Biology | NEET 2027 — Dr. Anand Mani (1.7K views)
+## New uploads (17)
+- Something Crazy is Coming Soon...🔥🤝 - #vipinsir #trending — Competition Wallah (1.6L views)
+- Cricket LIVE Commentary 🔥 — Physics Wallah - Alakh Pandey (85.7K views)
+- what we see depends on the perspective from which we look .. — Sankalp NEET Vedantu (30.9K views)
+- Guarantee Deta hu Mai!!😱🔥 #pw #neet #physicswallah — Yakeen (9.7K views)
+- Selection in Any Medical College!!🔥 #pw #neet #physicswallah — Yakeen (34.7K views)
+- The truth about Spermatogonia (2n or n?) 🧬 #neet #neet2027 #biology #medstudent — Dr. Anand Mani (397 views)
+- THIS IS GOING TO BE LEGENDARY! — Physics by Prateek Jain (Unacademy) (2.0K views)
+- Aloo Paratha Challenge by Prateek Sir — Physics by Prateek Jain (Unacademy) (17.8K views)
+- Unacademy PRATISHTHA Got Its Physics Superhero! — Physics by Prateek Jain (Unacademy) (11.8K views)
+- The Power of Your Own Money #independent #women #motivation #financialfreedom — Dr. Rakshita Singh (95.2K views)
 
 ## Audience demand
-150 comments · 8 questions · 0 panic signals.
-Themes: miss, backlog, please, kaise, drop, only, reneet, re-neet, dropper, late, kya karu
+150 comments · 2 questions · 1 panic signals.
+Themes: miss, please, help, late, backlog, only, fail, kaise, drop, dropper
