@@ -1,32 +1,32 @@
-# NEET Niche Brief — 2026-12-09
+# NEET Niche Brief — 2026-12-10
 
-**Verdict:** The niche is riding "Class" — strongest post is "Saleem Sir Interview in PW 😱" (9.3L new views).
-- **Topic:** Class / vipinsir / physicswallah
-- **Title formula:** ~58 chars, usually with emoji (‼️❓📉), an ALL-CAPS word.
-- **Student emotion:** focused on miss, please, help
+**Verdict:** The niche is riding "Samapti" — strongest post is "Types of Teachers ft. Vipin Sir and Samapti Ma’am🔥😂 - #funny #missio" (6.9L new views).
+- **Topic:** Samapti / ma'am / physicswallah
+- **Title formula:** ~63 chars, usually with emoji (‼️❓📉), an ALL-CAPS word.
+- **Student emotion:** focused on miss, only, please
 
 ## Biggest movers
-1. **Saleem Sir Interview in PW 😱** — Physics Wallah - Alakh Pandey — 16.6L views (+9.3L)
-2. **Something Crazy is Coming Soon...🔥🤝 - #vipinsir #trending** — Competition Wallah — 1.6L views (+1.6L)
-3. **PW NEET Faculties X Marvel Character🔥 #pw #neet #physicswallah** — Competition Wallah — 5.5L views (+1.5L)
-4. **The Power of Your Own Money #independent #women #motivation #financialfreedom** — Dr. Rakshita Singh — 95.2K views (+95.2K)
-5. **Cricket LIVE Commentary 🔥** — Physics Wallah - Alakh Pandey — 85.7K views (+85.7K)
-6. **Yakeen 3.0 2027 - 1st Free Class of Organic Chemistry by Amit Sir🔥 || NEET 2027** — Yakeen — 84.9K views (+84.9K)
-7. **Yakeen 3.0 2027 - 1st Free Class of Organic Chemistry by Yogesh Sir🔥 || NEET 2027** — Yakeen — 64.4K views (+64.4K)
-8. **Backlogs in December? Only 3 Months to Complete Your Syllabus! MR Sir’s Master Plan | NEET 2027 ** — PW COMBATANT  — 1.4L views (+56.1K)
+1. **Types of Teachers ft. Vipin Sir and Samapti Ma’am🔥😂 - #funny #mission100** — Competition Wallah — 6.9L views (+6.9L)
+2. **Samapti Ma'am And Gang ☠️** — Physics Wallah - Alakh Pandey — 3.1L views (+3.1L)
+3. **Saleem Sir Interview in PW 😱** — Physics Wallah - Alakh Pandey — 18.3L views (+1.8L)
+4. **She Was Giving Birth, They Were Laughing- Why Shame Women? #empowerment #humanbody** — Dr. Rakshita Singh — 1.7L views (+1.7L)
+5. **PW NEET Faculties X Marvel Character🔥 #pw #neet #physicswallah** — Competition Wallah — 7.0L views (+1.5L)
+6. **Cricket LIVE Commentary 🔥** — Physics Wallah - Alakh Pandey — 1.7L views (+82.4K)
+7. **Something Crazy is Coming Soon...🔥🤝 - #vipinsir #trending** — Competition Wallah — 2.2L views (+59.0K)
+8. **GTA 6 X Mission 100🔥 #pw #neet #physicswallah** — Competition Wallah — 51.7K views (+51.7K)
 
-## New uploads (17)
-- Something Crazy is Coming Soon...🔥🤝 - #vipinsir #trending — Competition Wallah (1.6L views)
-- Cricket LIVE Commentary 🔥 — Physics Wallah - Alakh Pandey (85.7K views)
-- what we see depends on the perspective from which we look .. — Sankalp NEET Vedantu (30.9K views)
-- Guarantee Deta hu Mai!!😱🔥 #pw #neet #physicswallah — Yakeen (9.7K views)
-- Selection in Any Medical College!!🔥 #pw #neet #physicswallah — Yakeen (34.7K views)
-- The truth about Spermatogonia (2n or n?) 🧬 #neet #neet2027 #biology #medstudent — Dr. Anand Mani (397 views)
-- THIS IS GOING TO BE LEGENDARY! — Physics by Prateek Jain (Unacademy) (2.0K views)
-- Aloo Paratha Challenge by Prateek Sir — Physics by Prateek Jain (Unacademy) (17.8K views)
-- Unacademy PRATISHTHA Got Its Physics Superhero! — Physics by Prateek Jain (Unacademy) (11.8K views)
-- The Power of Your Own Money #independent #women #motivation #financialfreedom — Dr. Rakshita Singh (95.2K views)
+## New uploads (31)
+- Types of Teachers ft. Vipin Sir and Samapti Ma’am🔥😂 - #funny #mission100 — Competition Wallah (6.9L views)
+- Mission 100 - NEET 2027 — Competition Wallah (0 views)
+- GTA 6 X Mission 100🔥 #pw #neet #physicswallah — Competition Wallah (51.7K views)
+- Samapti Ma'am And Gang ☠️ — Physics Wallah - Alakh Pandey (3.1L views)
+- Right Way For Complete Revision | NEET 2027 Preparation | 145 Days Left — Sankalp NEET Vedantu (0 views)
+- 4 years. 8 comeback attempts. Still waiting for that one result.neet #neetresult #neetexam — Sankalp NEET Vedantu (12.4K views)
+- When to watch one shot lecture |neet2027 #neet2027 — Sankalp NEET Vedantu (11.3K views)
+- NEET 2027 me 1st Rank kese laye 😱 #neet2027 #pw #yakeen — Yakeen (22.7K views)
+- Plant Growth and Development in 1 Shot | NCERT Line by Line 🔥 | NEET 2027 — Yakeen (11.1K views)
+- Every Aspirant should learn from this movie 🔥 #pw #300 #shorts — Yakeen (13.1K views)
 
 ## Audience demand
-150 comments · 2 questions · 1 panic signals.
-Themes: miss, please, help, late, backlog, only, fail, kaise, drop, dropper
+150 comments · 2 questions · 2 panic signals.
+Themes: miss, only, please, fail, kaise
