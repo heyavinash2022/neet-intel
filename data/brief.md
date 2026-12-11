@@ -1,32 +1,32 @@
-# NEET Niche Brief — 2026-12-10
+# NEET Niche Brief — 2026-12-11
 
-**Verdict:** The niche is riding "Samapti" — strongest post is "Types of Teachers ft. Vipin Sir and Samapti Ma’am🔥😂 - #funny #missio" (6.9L new views).
-- **Topic:** Samapti / ma'am / physicswallah
-- **Title formula:** ~63 chars, usually with emoji (‼️❓📉), an ALL-CAPS word.
-- **Student emotion:** focused on miss, only, please
+**Verdict:** The niche is riding "Mission100" — strongest post is "Types of Teachers ft. Vipin Sir and Samapti Ma’am🔥😂 - #funny #missio" (8.1L new views).
+- **Topic:** Mission100 / samapti / ma'am
+- **Title formula:** ~60 chars, usually with emoji (‼️❓📉), an ALL-CAPS word.
+- **Student emotion:** focused on miss, please, only
 
 ## Biggest movers
-1. **Types of Teachers ft. Vipin Sir and Samapti Ma’am🔥😂 - #funny #mission100** — Competition Wallah — 6.9L views (+6.9L)
-2. **Samapti Ma'am And Gang ☠️** — Physics Wallah - Alakh Pandey — 3.1L views (+3.1L)
-3. **Saleem Sir Interview in PW 😱** — Physics Wallah - Alakh Pandey — 18.3L views (+1.8L)
-4. **She Was Giving Birth, They Were Laughing- Why Shame Women? #empowerment #humanbody** — Dr. Rakshita Singh — 1.7L views (+1.7L)
-5. **PW NEET Faculties X Marvel Character🔥 #pw #neet #physicswallah** — Competition Wallah — 7.0L views (+1.5L)
-6. **Cricket LIVE Commentary 🔥** — Physics Wallah - Alakh Pandey — 1.7L views (+82.4K)
-7. **Something Crazy is Coming Soon...🔥🤝 - #vipinsir #trending** — Competition Wallah — 2.2L views (+59.0K)
-8. **GTA 6 X Mission 100🔥 #pw #neet #physicswallah** — Competition Wallah — 51.7K views (+51.7K)
+1. **Types of Teachers ft. Vipin Sir and Samapti Ma’am🔥😂 - #funny #mission100** — Competition Wallah — 15.0L views (+8.1L)
+2. **Angry Chacha ji Vs NEET Aspirant 😤 #mission100 #mrsir #pw** — Competition Wallah — 4.1L views (+4.1L)
+3. **Samapti Ma'am And Gang ☠️** — Physics Wallah - Alakh Pandey — 6.0L views (+2.8L)
+4. **Bhai Side Ho Jao 😂** — Physics Wallah - Alakh Pandey — 2.2L views (+2.2L)
+5. **She Was Giving Birth, They Were Laughing- Why Shame Women? #empowerment #humanbody** — Dr. Rakshita Singh — 3.4L views (+1.8L)
+6. **PW NEET Faculties X Marvel Character🔥 #pw #neet #physicswallah** — Competition Wallah — 8.4L views (+1.4L)
+7. **Saleem Sir Interview in PW 😱** — Physics Wallah - Alakh Pandey — 19.0L views (+66.4K)
+8. **Unacademy PRATISHTHA: 11 Years. Still Unstoppable!** — Physics by Prateek Jain (Unacademy) — 44.3K views (+44.3K)
 
-## New uploads (31)
-- Types of Teachers ft. Vipin Sir and Samapti Ma’am🔥😂 - #funny #mission100 — Competition Wallah (6.9L views)
-- Mission 100 - NEET 2027 — Competition Wallah (0 views)
-- GTA 6 X Mission 100🔥 #pw #neet #physicswallah — Competition Wallah (51.7K views)
-- Samapti Ma'am And Gang ☠️ — Physics Wallah - Alakh Pandey (3.1L views)
-- Right Way For Complete Revision | NEET 2027 Preparation | 145 Days Left — Sankalp NEET Vedantu (0 views)
-- 4 years. 8 comeback attempts. Still waiting for that one result.neet #neetresult #neetexam — Sankalp NEET Vedantu (12.4K views)
-- When to watch one shot lecture |neet2027 #neet2027 — Sankalp NEET Vedantu (11.3K views)
-- NEET 2027 me 1st Rank kese laye 😱 #neet2027 #pw #yakeen — Yakeen (22.7K views)
-- Plant Growth and Development in 1 Shot | NCERT Line by Line 🔥 | NEET 2027 — Yakeen (11.1K views)
-- Every Aspirant should learn from this movie 🔥 #pw #300 #shorts — Yakeen (13.1K views)
+## New uploads (19)
+- Angry Chacha ji Vs NEET Aspirant 😤 #mission100 #mrsir #pw — Competition Wallah (4.1L views)
+- English बोलना नहीं आता ? #physicswallah — Physics Wallah - Alakh Pandey (16.0K views)
+- Bhai Side Ho Jao 😂 — Physics Wallah - Alakh Pandey (2.2L views)
+- Channel H@ck Ho Gaya!!😱💀 #pw #neet #physicswallah — Yakeen (37.6K views)
+- India’s Most Supercharged Team is Coming🔥 #pw #neet #physicswallah — Yakeen (12.7K views)
+- One Oocyte = How Many Ova? 🤯 Assertion-Reason | NEET 2027 #shorts — Dr. Anand Mani (62 views)
+- Cell Cycle and Cell Division One Shot | Class 11 NCERT Biology | NEET 2027 | Zoha Ma'am — Dr. Anand Mani (503 views)
+- Order of Oogenesis – Can You Get It Right? 🧬 | NEET 2027 #shorts — Dr. Anand Mani (316 views)
+- Cell Cycle and Cell Division 🔥 | 75 Most Expected Questions for NEET 2027 | NEET Biology — Dr. Anand Mani (682 views)
+- Female Accessory Ducts – Quick NEET Check ✅ | NEET 2027 Biology #shorts — Dr. Anand Mani (242 views)
 
 ## Audience demand
-150 comments · 2 questions · 2 panic signals.
-Themes: miss, only, please, fail, kaise
+150 comments · 3 questions · 3 panic signals.
+Themes: miss, please, only, late
