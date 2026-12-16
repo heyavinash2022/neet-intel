@@ -1,32 +1,32 @@
 # NEET Niche Brief — 2026-12-16
 
-**Verdict:** The niche is riding "Mission100" — strongest post is "Laughter is the best Medicine💊 ft. Vipin Sir & Samapti Ma'am🔥 - #mis" (2.0L new views).
-- **Topic:** Mission100 / 100 / mission
-- **Title formula:** ~67 chars, usually with emoji (‼️❓📉), an ALL-CAPS word.
-- **Student emotion:** focused on please, miss, waste
+**Verdict:** The niche is riding "Comeback" — strongest post is "100 din में NEET Comeback 🔥 Mission NEET 2027 with Comeback Kit💪🏻" (5.0L new views).
+- **Topic:** Comeback / 100 / mission
+- **Title formula:** ~65 chars, usually with emoji (‼️❓📉), an ALL-CAPS word.
+- **Student emotion:** focused on miss, only, drop
 
 ## Biggest movers
-1. **Laughter is the best Medicine💊 ft. Vipin Sir & Samapti Ma'am🔥 - #mission100 #neet** — Competition Wallah — 12.6L views (+2.0L)
-2. **Why delivery happens in Hospitals?Animals Give Birth on Streets,Grandmothers at Home. #biology** — Dr. Rakshita Singh — 1.9L views (+1.6L)
-3. **Ab Hoga Comeback Guys🤝🔥 - #mrsir #mission100 #neet** — Competition Wallah — 1.5L views (+1.5L)
-4. **Mission 100 - Chemistry Faculty Revealed🔥 The POWER Trio 💪🏻** — Competition Wallah — 1.4L views (+1.3L)
-5. **Life is Tough - Reality💯 #pw #neet #physicswallah** — Yakeen — 1.2L views (+1.2L)
-6. **Vipin Sir और Sudhanshu Sir की RACE😂🏃🏻 #pw #neet #mission100** — Competition Wallah — 1.1L views (+1.1L)
-7. **Mission 100 से 330 to 650+ in NEET 2027? Real Roadmap (No Fake Motivation) 🔥 | Vipu Bhaiya** — PW COMBATANT  — 1.7L views (+65.6K)
-8. **Mission 100 2027 - Comeback Kit Unboxing🤯 - #neet2027 #samaptimam #mission100** — Competition Wallah — 1.5L views (+65.0K)
+1. **100 din में NEET Comeback 🔥 Mission NEET 2027 with Comeback Kit💪🏻** — Competition Wallah — 5.0L views (+5.0L)
+2. **Life is Tough - Reality💯 #pw #neet #physicswallah** — Yakeen — 4.7L views (+3.5L)
+3. **Vipin Sir और Sudhanshu Sir की RACE😂🏃🏻 #pw #neet #mission100** — Competition Wallah — 3.1L views (+2.0L)
+4. **Mr Sir, Sudhanshu Sir subah 4 Bje🥶😂 #pw #neet #mission100** — Yakeen — 1.3L views (+1.3L)
+5. **PW App Crashed😱 #pw #neet #mission100** — Competition Wallah — 1.1L views (+1.1L)
+6. **Laughter is the best Medicine💊 ft. Vipin Sir & Samapti Ma'am🔥 - #mission100 #neet** — Competition Wallah — 13.7L views (+1.1L)
+7. **Why delivery happens in Hospitals?Animals Give Birth on Streets,Grandmothers at Home. #biology** — Dr. Rakshita Singh — 2.9L views (+1.0L)
+8. **Mission 100 Comeback Kit🔥#pw #neet #mission100** — Competition Wallah — 69.7K views (+69.7K)
 
-## New uploads (12)
-- Vipin Sir और Sudhanshu Sir की RACE😂🏃🏻 #pw #neet #mission100 — Competition Wallah (1.1L views)
-- Ab Hoga Comeback Guys🤝🔥 - #mrsir #mission100 #neet — Competition Wallah (1.5L views)
-- Life is Tough - Reality💯 #pw #neet #physicswallah — Yakeen (1.2L views)
-- DNA Length to Base Pairs in 2 Seconds | NEET 2027 Biology Trick #shorts — Dr. Anand Mani (128 views)
-- Structural Organisation in Animals One Shot | Class 11 NCERT Biology | NEET 2027 — Dr. Anand Mani (709 views)
-- Restriction Endonuclease vs Exonuclease in 15 Minutes | NEET 2027 Biology — Dr. Anand Mani (461 views)
-- Paper Easy or Tough: NEET 2027 Competition Reality ⚠️ You Have No Idea How Tough It Is! | MR Sir — PW COMBATANT  (3.0K views)
-- 🚀Can I Crack NEET if I start now? Wassim Bhat  — Unacademy NEET English (8.7K views)
-- NEET 2027 in 4 Months- Turn things Around- Inconsistent? Incomplete Syllabus? Comeback! — Dr. Rakshita Singh (62.3K views)
-- Mission 100 honest review by student ! 😱 — Dr. Parth Goyal (12.0K views)
+## New uploads (19)
+- Mission 100 Comeback Kit🔥#pw #neet #mission100 — Competition Wallah (69.7K views)
+- Important for MISSION 100🚨 #pw #neet #mission100 — Competition Wallah (66.4K views)
+- PW App Crashed😱 #pw #neet #mission100 — Competition Wallah (1.1L views)
+- Mission 100 Faculties Grand Entry🔥 #pw #neet #physicswallah — Competition Wallah (67.4K views)
+- 16 December 2026 — Sankalp NEET Vedantu (2.8K views)
+- Mission 100 will make your future come true 🔥 #pw #mission100 #physicswallah — Yakeen (22.9K views)
+- Mr Sir, Sudhanshu Sir subah 4 Bje🥶😂 #pw #neet #mission100 — Yakeen (1.3L views)
+- Amines One Shot | Class 12 NCERT Chemistry | NEET 2027 — Dr. Anand Mani (800 views)
+- NEET 2027 Aspirants! Your Journey to 500+ Starts Here! 🔥 #neet2027 #dranandmani — Dr. Anand Mani (1.8K views)
+- How to Utilise Mission 100 Smartly for NEET 2027? 🔥 Complete Strategy & FAQs | Sudhanshu Sir — PW COMBATANT  (24.3K views)
 
 ## Audience demand
-150 comments · 8 questions · 5 panic signals.
-Themes: please, miss, waste, late, kaise, overage, help, tension
+150 comments · 6 questions · 3 panic signals.
+Themes: miss, only, drop, please, dropper, late, waste, help, kaise
