@@ -1,32 +1,32 @@
-# NEET Niche Brief — 2026-12-21
+# NEET Niche Brief — 2026-12-22
 
-**Verdict:** The niche is riding "Kota" — strongest post is "NEET 2027 Chemistry: 180/180 MASTERPLAN🔥 | Complete 100-Day Roadmap " (1.1L new views).
-- **Topic:** Kota / 180 / 100
-- **Title formula:** ~58 chars, usually with emoji (‼️❓📉), an ALL-CAPS word.
-- **Student emotion:** focused on miss, kaise, drop
+**Verdict:** The niche is riding "100" — strongest post is "100 Din Me Selection Kaise?😱☠️ #mission100 #pw #neet2027" (96.7K new views).
+- **Topic:** 100 / day / 180
+- **Title formula:** ~68 chars, usually with emoji (‼️❓📉), an ALL-CAPS word.
+- **Student emotion:** focused on miss, please, help
 
 ## Biggest movers
-1. **NEET 2027 Chemistry: 180/180 MASTERPLAN🔥 | Complete 100-Day Roadmap ** — Competition Wallah — 1.1L views (+1.1L)
-2. **Vipin Sir Kota Grand Entry🔥 - #kota #vipinsir #meetup** — Competition Wallah — 1.3L views (+91.8K)
-3. **Bachho ne Comeback Kit Free me mangli hai 🥹😂 #pw #physicswallah #mission100** — Yakeen — 83.4K views (+83.4K)
-4. **180/180 in Physics🔥 | Day 1 - Day 100 NEET Physics Roadmap🚀** — Competition Wallah — 3.2L views (+66.8K)
-5. **MR Sir Aura in Kota🔥 - #mrsir #kota #meetup** — Competition Wallah — 3.0L views (+48.1K)
-6. **Goosebumps Alert by MR Sir 😳🔥 #meetup #physicswallah #kota** — Competition Wallah — 45.2K views (+45.2K)
-7. **How to SPEAK ENGLISH ?? by Alakh Sir | @PWEarnersMobile** — Physics Wallah - Alakh Pandey — 23.4L views (+43.6K)
-8. **GRAND KOTA MEETUP🔥 Mission 100 NEET** — Competition Wallah — 2.3L views (+42.1K)
+1. **100 Din Me Selection Kaise?😱☠️ #mission100 #pw #neet2027** — Competition Wallah — 96.7K views (+96.7K)
+2. **NEET 2027 Chemistry: 180/180 MASTERPLAN🔥 | Complete 100-Day Roadmap ** — Competition Wallah — 1.8L views (+69.5K)
+3. **Bachho ne Comeback Kit Free me mangli hai 🥹😂 #pw #physicswallah #mission100** — Yakeen — 1.5L views (+65.6K)
+4. **NEET 2027 - Complete 100-Day Biology Roadmap by Vipin Sir🔥** — Yakeen — 52.7K views (+52.7K)
+5. **How to SPEAK ENGLISH ?? by Alakh Sir | @PWEarnersMobile** — Physics Wallah - Alakh Pandey — 23.8L views (+46.3K)
+6. **180/180 in Physics🔥 | Day 1 - Day 100 NEET Physics Roadmap🚀** — Competition Wallah — 3.6L views (+34.8K)
+7. **NEET 2027 Crack Karna Hai? Aaj Se Ye 5 Kaam Shuru Karo #shorts** — SUDHANSHU [MBBS]- Mentexx — 29.1K views (+29.1K)
+8. **Parents ko Proud Feel karwana hai 🥹❤️ #pw #mission #mrsir** — Yakeen — 53.5K views (+25.0K)
 
-## New uploads (17)
-- NEET 2027 Chemistry: 180/180 MASTERPLAN🔥 | Complete 100-Day Roadmap  — Competition Wallah (1.1L views)
-- Get ready for the Mission 100 🔥 #pw #mission100 #physicswallah — Competition Wallah (13.8K views)
-- Goosebumps Alert by MR Sir 😳🔥 #meetup #physicswallah #kota — Competition Wallah (45.2K views)
-- Photosynthesis in Higher Plants Class 11 One Shot | NEET 2027 | All Concepts & Theory | By Tarun Sir — Sankalp NEET Vedantu (4.1K views)
-- Parents ko Proud Feel karwana hai 🥹❤️ #pw #mission #mrsir — Yakeen (28.5K views)
-- Bachho ne Comeback Kit Free me mangli hai 🥹😂 #pw #physicswallah #mission100 — Yakeen (83.4K views)
-- Ionic Equilibrium One Shot | Class 11 NCERT Chemistry | NEET 2027 — Dr. Anand Mani (1.1K views)
-- Can I Crack NEET 2027 From Mission 100 Batch? Honest review | Dr. Anand Mani — Dr. Anand Mani (13.3K views)
-- MR Sir Pranked PW Counsellor in Live Class! 😂 "Padhne Mein Mann Nahi Lagta" || By MR Sir — PW COMBATANT  (23.0K views)
-- Only 4 Months Left? You Still Have a Chance! 🔥| Wassim Sir #neet2027 #neetpreparation — Unacademy NEET English (5.0K views)
+## New uploads (18)
+- MR sir Visited Radha Krishna Mandir 🥹🙏🏻 #kota #mrsir #pw — Competition Wallah (22.8K views)
+- 100 Din Me Selection Kaise?😱☠️ #mission100 #pw #neet2027 — Competition Wallah (96.7K views)
+- New roads.Bigger dreams. Stronger determination.Ready to move forward with new energy and new goals! — Sankalp NEET Vedantu (9.3K views)
+- NEET 2027 - Complete 100-Day Biology Roadmap by Vipin Sir🔥 — Yakeen (52.7K views)
+- Sirf "Bhookh" ka Fark hai 💯😱 #pw #mission100 #kotameetup — Yakeen (19.8K views)
+- Most Important Chapters For NEET 2027 | 100 Days Plan | Target 600+ Marks | Dr. Anand Mani — Dr. Anand Mani (10.5K views)
+- Excretory Products and Their Elimination🔥| 58 Most Expected Questions for NEET 2027 | NEET — Dr. Anand Mani (580 views)
+- Excretory Products and Their Elimination One Shot | Class 11 NCERT Biology | NEET 2027 — Dr. Anand Mani (1.1K views)
+- 14 Feb पे Vipu Bhaiya Ka अनोखा Startup Plan 😂🌹Rose Day, Teddy Day, Hug Day Aur 14 Feb MASTERPLAN 💀 — PW COMBATANT  (1.2K views)
+- NEET 2027 | Stop Wasting Time, Start Revising! | Yawar Sir  #neet2027 #neetpreparation — Unacademy NEET English (3.4K views)
 
 ## Audience demand
-148 comments · 5 questions · 2 panic signals.
-Themes: miss, kaise, drop, dropper, mbbs, seat, fail, help
+150 comments · 8 questions · 1 panic signals.
+Themes: miss, please, help, drop, only, dropper, kaise, backlog, fail, mbbs, seat
