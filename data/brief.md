@@ -1,32 +1,32 @@
-# NEET Niche Brief — 2026-12-25
+# NEET Niche Brief — 2026-12-26
 
-**Verdict:** The niche is riding "Nta" — strongest post is "NTA Update - NTA Profile🚨 #pw #neet #mrsir" (2.1L new views).
-- **Topic:** Nta / profile / update
-- **Title formula:** ~57 chars, usually with emoji (‼️❓📉), an ALL-CAPS word.
-- **Student emotion:** focused on please, backlog, help
+**Verdict:** The niche is riding "Nta" — strongest post is "MISSION 100 2027🔥 - LIVE Orientation Session | NEET 2027" (1.6L new views).
+- **Topic:** Nta / 100 / physicswallah
+- **Title formula:** ~66 chars, usually with a year (NEET 2027), emoji (‼️❓📉), an ALL-CAPS word.
+- **Student emotion:** focused on miss, please, backlog
 
 ## Biggest movers
-1. **NTA Update - NTA Profile🚨 #pw #neet #mrsir** — Competition Wallah — 2.1L views (+2.1L)
-2. **NEET 2027 Form Registration Begins? Make Your My NTA Profile Now (Step by Step)** — Physics by Prateek Jain (Unacademy) — 1.4L views (+1.4L)
-3. **My NTA profile - new update** — Sankalp NEET Vedantu — 96.2K views (+85.1K)
-4. **Vipin Sir,SKC Sir गए Comeback Kit Deliver करने❤️ #pw #neet #physicswallah** — Competition Wallah — 5.4L views (+79.5K)
-5. **NEET 2027 Physics: Complete Chapter-Wise Blueprint 🔥 Weightage + Priority Order** — Competition Wallah — 74.2K views (+74.2K)
-6. **Trend in NEET pov ❤️ #pw #physicswallah #neet2027** — Yakeen — 51.8K views (+51.8K)
-7. **Scenes at Hospital with female Dr😭🥲** — Beauty Jha[MBBS] — 32.1K views (+32.1K)
-8. **NEET 2027: आखिरी 100 दिनों का पूरा Game Plan! 🔥 | Mission 100** — Yakeen — 30.6K views (+30.6K)
+1. **MISSION 100 2027🔥 - LIVE Orientation Session | NEET 2027** — Competition Wallah — 1.6L views (+1.6L)
+2. **Vipin Sir,SKC Sir गए Comeback Kit Deliver करने❤️ #pw #neet #physicswallah** — Competition Wallah — 6.8L views (+1.4L)
+3. **NTA Big Update: My NTA Profile क्या है? Is It Mandatory? Decoded | NEET, JEE & CUET 2027 | MR Sir** — PW COMBATANT  — 80.2K views (+80.2K)
+4. **100 Days for NEET💯 #pw #neet #vipinsir** — Competition Wallah — 62.1K views (+62.1K)
+5. **NTA Update - NTA Profile🚨 #pw #neet #mrsir** — Competition Wallah — 2.7L views (+60.7K)
+6. **Trend in NEET pov ❤️ #pw #physicswallah #neet2027** — Yakeen — 1.1L views (+57.7K)
+7. **NEET 2027: आखिरी 100 दिनों का पूरा Game Plan! 🔥 | Mission 100** — Yakeen — 73.2K views (+42.6K)
+8. **Will NTA Postpone NEET 2027 Exam? Dr. Anand Mani** — Dr. Anand Mani — 41.0K views (+41.0K)
 
 ## New uploads (15)
-- 100 Din Me Selection Hoga Kya?😳💯 #pw #neet #physicswallah — Competition Wallah (22.9K views)
-- NEET 2027 Physics: Complete Chapter-Wise Blueprint 🔥 Weightage + Priority Order — Competition Wallah (74.2K views)
-- NTA Update - NTA Profile🚨 #pw #neet #mrsir — Competition Wallah (2.1L views)
-- MISSION 100 2027🔥 - Live Orientation Session | NEET 2027 — Competition Wallah (0 views)
-- NTA my profile - complete steps #neet2027 #jeemains — Sankalp NEET Vedantu (18.3K views)
-- NTA Big update- how to create my profile — Sankalp NEET Vedantu (16.9K views)
-- NEET 2027: आखिरी 100 दिनों का पूरा Game Plan! 🔥 | Mission 100 — Yakeen (30.6K views)
-- Trend in NEET pov ❤️ #pw #physicswallah #neet2027 — Yakeen (51.8K views)
-- Don't Solve PYQ For NEET 2027 Biology | Solve These Top 1000 Questions | Dr. Anand Mani — Dr. Anand Mani (9.6K views)
-- What Would You Wish for If Anand Sir Was Your Santa? 🎄🎅    #meerychristmas #neet2027 — Dr. Anand Mani (2.1K views)
+- GOC in ONE SHOT || All Concepts, Tricks & PYQ || NEET 2027 — Competition Wallah (0 views)
+- 100 Days for NEET💯 #pw #neet #vipinsir — Competition Wallah (62.1K views)
+- NEET 2027 - Complete 100-Day Organic Chemistry Roadmap by SKC Sir🔥 — Yakeen (17.8K views)
+- Chemical Coordination and Integration🔥| 61 Most Expected Questions for NEET 2027 | NEET Biology — Dr. Anand Mani (689 views)
+- How To Crack NEET 2027 In Last 100 Days From 0 Level | Most Realistic Strategy | Dr. Anand Mani — Dr. Anand Mani (8.8K views)
+- New NTA Profile Mandatory For NEET 2027 Students? NTA Latest Update | Dr. Anand Mani — Dr. Anand Mani (19.5K views)
+- Will NTA Postpone NEET 2027 Exam? Dr. Anand Mani — Dr. Anand Mani (41.0K views)
+- NTA Profile Banana Zaroori Hai? | Pankaj Sir's Honest Reaction on NTA & UMC Admission Update 😂 — PW COMBATANT  (3.1K views)
+- No One Is Safe! 💀 MR Sir Brutally Roasted Chemistry & Its Teachers! 😂 — PW COMBATANT  (3.4K views)
+- NTA Big Update: My NTA Profile क्या है? Is It Mandatory? Decoded | NEET, JEE & CUET 2027 | MR Sir — PW COMBATANT  (80.2K views)
 
 ## Audience demand
-140 comments · 18 questions · 0 panic signals.
-Themes: please, backlog, help, miss, kaise, drop, leak, fail, reneet, marks, government
+147 comments · 13 questions · 2 panic signals.
+Themes: miss, please, backlog, help, scared, marks, drop, only, kaise, leak, dropper, mbbs
